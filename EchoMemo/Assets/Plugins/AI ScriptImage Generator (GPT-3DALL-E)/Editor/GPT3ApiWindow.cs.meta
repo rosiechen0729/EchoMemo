@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: a0a4659b1b08400489cb117aa7de1baf
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244324
+  packageName: AI Script/Image Generator (GPT-3/DALL-E)
+  packageVersion: 1.3
+  assetPath: Assets/Plugins/AI ScriptImage Generator (GPT-3DALL-E)/Editor/GPT3ApiWindow.cs
+  uploadId: 570619

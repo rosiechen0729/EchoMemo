@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d58bed7ff8f3fa44db342a91a31988ae
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 244324
+  packageName: AI Script/Image Generator (GPT-3/DALL-E)
+  packageVersion: 1.3
+  assetPath: Assets/Plugins/AI ScriptImage Generator (GPT-3DALL-E)/OpenAI Editor
+    Window.docx
+  uploadId: 570619
